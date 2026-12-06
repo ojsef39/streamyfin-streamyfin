@@ -13,3 +13,8 @@ export const LIVE_TV_GUIDE_CHANNEL_COLUMN_WIDTH = 64;
 // scrolled past it, and stops this far before the program's end. Closer, the
 // title had less room than it needs and wrapped again on every scroll step.
 export const LIVE_TV_GUIDE_PINNED_TITLE_MIN_WIDTH = 140;
+
+export const LIVE_TV_CHANNEL_PAGE_SIZE = 50;
+export const LIVE_TV_CHANNEL_SEARCH_DELAY_MS = 200;
+export const LIVE_TV_CHANNEL_PROGRAM_REFRESH_MS = 60_000;
+export const LIVE_TV_CHANNEL_PROGRAM_LOOKAHEAD_MS = 6 * LIVE_TV_GUIDE_HOUR_MS;
